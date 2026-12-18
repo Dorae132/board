@@ -1,0 +1,19 @@
+index.html
+  s_08e9609cd0b06a::t_8bf62d509286b1 42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612172125.163",
+  "base_commit_sha": "b147e4b9f5cbc9faed2b999146748a0b77537110",
+  "prompts": {},
+  "sessions": {
+    "s_08e9609cd0b06a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_08e9609cd0b06a",
+        "model": "unknown"
+      },
+      "human_author": "Dorae132 <30282643+Dorae132@users.noreply.github.com>"
+    }
+  }
+}
